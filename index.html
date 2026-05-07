@@ -1,0 +1,99 @@
+html<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Никита Резвый | Запчасти</title>
+    <style>
+        * { box-sizing: border-box; }
+        
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            color: white;
+        }
+
+        /* Настройка фона с твоим фото */
+        .bg-image {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('myfoto.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 100%;
+            width: 100%;
+            position: fixed;
+            z-index: -1;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Мигающий номер */
+        .phone-link {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff3333;
+            text-decoration: none;
+            text-shadow: 0 0 10px rgba(255,0,0,0.5);
+            animation: blink 0.8s infinite;
+            margin-bottom: 20px;
+        }
+
+        @keyframes blink {
+            0% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(1.05); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        h1 { font-size: 36px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 2px; }
+        p { font-size: 20px; margin-bottom: 30px; line-height: 1.4; max-width: 400px; }
+
+        .btn {
+            width: 100%;
+            max-width: 300px;
+            padding: 18px;
+            margin: 10px 0;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-vk { background-color: #0077ff; color: white; }
+        .btn-main { background-color: #ffffff; color: #333; }
+        
+        .btn:active { transform: scale(0.95); }
+
+    </style>
+</head>
+<body>
+
+    <div class="bg-image"></div>
+
+    <div class="container">
+        <!-- Твой номер телефона (при нажатии на мобильном сразу пойдет вызов) -->
+        <a href="tel:+79502598782" class="phone-link">+7 (950) 259-87-82</a>
+
+        <h1>Никита Резвый</h1>
+        <p>Запчасти: быстро, качественно и точно в срок. Доставим то, что другие не могут!</p>
+
+        <button class="btn btn-main" onclick="alert('Рад знакомству! Звоните в любое время.')">Рад знакомству!</button>
+        
+        <a href="https://vk.com/rezviy_1" target="_blank" class="btn btn-vk">Мой VK (ID: rezviy_1)</a>
+    </div>
+
+</body>
+</html>
